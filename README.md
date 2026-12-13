@@ -6,6 +6,14 @@ online experiment. Everything is written in Rust, with no C or C++ dependencies.
 
 Dataset: Amazon Reviews 2023, Video Games 5-core ratings.
 
+## Results at a glance
+
+- Data: Amazon Reviews 2023 Video Games, 814,586 interactions, 94,762 users, 25,612 items.
+- Rust port: 6x faster than Python on the baselines step and 160x on the item-item CF fit. Serving cache-miss p50 is 3.4 ms against 22.4 ms in Python.
+- Simulated A/B test (4,447 control and 4,448 treatment users): hit@10 +6.9%, p = 0.33, not significant on this split. Power, sample-ratio-mismatch and A/A checks are in EXPERIMENT.md.
+
+Details and caveats are in RESULTS.md and EXPERIMENT.md.
+
 ## Status
 
 | milestone | state |
